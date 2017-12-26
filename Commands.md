@@ -29,3 +29,43 @@ Command | Usage | Description | Example
 bowling | `kumiko bowling` | Play a round of bowling. You can recieve credits if you win. | [Here](http://i.imgur.com/jzDrtE7.png)
 choose | `kumiko choose <options>` | Have Kumiko choose from a list of options. To make a multi word choice, surround it in quotes (") | [Here](http://i.imgur.com/gKDOo0W.png)
 trivia | `kumiko trivia [difficulty]` | Play a game of trivia. You will win $45 credits if you get the answer right. | [Here](http://i.imgur.com/1k2ijmx.png)
+
+# Image
+Command | Usage | Description | Example
+--- | --- | --- | ---
+awoo | `kumiko awoo` | Show a random awoo image. Powered by weeb.sh. | [Here](http://i.imgur.com/SgMBqnl.png)
+delet | `kumiko delet` | Show a random delet meme. Powered by weeb.sh. | [Here](http://i.imgur.com/eFcKg28.png)
+jojo | `kumiko jojo` | Show a random jojo image. Powered by weeb.sh. | [Here](http://i.imgur.com/Cvd687O.png)
+meme | `kumiko meme` | Show a random discord meme. Powered by weeb.sh. | [Here](http://i.imgur.com/B9ZGmqW.png)
+nani | `kumiko nani` | Omae wa mou shindeiru. Powered by weeb.sh | [Here](http://i.imgur.com/I1kJE1G.png)
+owo | `kumiko owo` | Show a random owo meme. Powered by weeb.sh. | [Here](http://i.imgur.com/RKXHBtV.png)
+rem | `kumiko rem` | Show a random rem image. Powered by weeb.sh. | [Here](http://i.imgur.com/JWcbeJU.png)
+sumfuk | `kumiko sumfuk` | Show a sumfuk meme. Powered by weeb.sh. | [Here](http://i.imgur.com/IghjBVT.png)
+waifu | `kumiko waifu` | Shows you a fact about your waifu. ;) Powered by weeb.sh. | [Here](http://i.imgur.com/LlKNgi2.png)
+
+# Info
+Command | Usage | Description | Example
+--- | --- | --- | ---
+about | `kumiko about` | Show a little message about me with some minor stats. | [Here](http://i.imgur.com/KqDlls7.png)
+avatar | `kumiko about [member]` | Show yours or another member's avatar. | [Here](http://i.imgur.com/xWFcqoi.png)
+guildinfo | `kumiko guildinfo` | Show information about this guild. | [Here](http://i.imgur.com/GUO7Ejx.png)
+help | `kumiko help [command]` | Show a list of commands or request help on one. | [Here](http://i.imgur.com/X2iK2GX.png) and [here](http://i.imgur.com/qYgiGgY.png)
+info | `kumiko info` | Show technical information about the bot. | [Here](http://i.imgur.com/kda7gCU.png)
+invite | `kumiko invite` | Get Kumiko's invite link not in an embed. | [Here](http://i.imgur.com/EBdWDR7.png)
+ping | `kumiko ping` | Get Kumiko's current heartbeat and websocket. | [Here](http://i.imgur.com/gUpwIKQ.png)
+urban | `kumiko urban <parameters>` | Get a result from urban dictionary. Use `-number <number>` to get a different number result. | [Here](http://i.imgur.com/CHFE6eN.png)
+userinfo | `kumiko userinfo [user]` | Get information on yourself or another user. | [Here](http://i.imgur.com/VF86Kjl.png) and [here](http://i.imgur.com/78qbIdK.png)
+weather | `kumiko weather <city, country code>` | Get weather information on a city from OpenWeatherMap. Separate the city and country code with a comma (,) to get an exact city, but the country code is not mandatory. | [Here](http://i.imgur.com/6wKYAbf.png)
+
+# Mod
+Command | Usage | Description | Example
+--- | --- | --- | ---
+ban | `kumiko ban <user> [reason]` | Ban a user from the guild with an optional reason. | [Here](http://i.imgur.com/12MJ1Eq.png)
+hackban | `kumiko hackban <userid> [reason]` | Ban a user by ID with an optional reason. | [Here](http://i.imgur.com/dfsB8UX.png)
+kick | `kumiko kick <user> [reason]` | Kick a user from the guild with an optional reason. | [Here](http://i.imgur.com/OT2YJDz.png)
+mute | `kumiko mute <user> [reason]` | Mute a user by applying the guild's set mute role, set with `kumiko muterole`. | [Here](http://i.imgur.com/dIwEb1C.png)
+prune | `kumiko prune <number>` | Prune a certain number of messages from the channel. If the number is over 100, it automatically shrinks to 100. | [Here](http://i.imgur.com/z2V35sC.gif)
+role | `kumiko role <user> <role>` | Add or remove a role to/from a user. | [Here](http://i.imgur.com/XglLA6I.png)
+softban | `kumiko softban <user> [reason]` | Ban and unban a user to clear messages. | No image available.
+unban | `kumiko unban <userid>` | Unban a user by their ID. | [Here](http://i.imgur.com/SZ6WZlu.png)
+unmute | `kumiko unmute <user>` | Remove the mute role from a user. | [Here](http://i.imgur.com/uL1xsLh.png)
