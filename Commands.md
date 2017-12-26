@@ -56,6 +56,7 @@ ping | `kumiko ping` | Get Kumiko's current heartbeat and websocket. | [Here](ht
 urban | `kumiko urban <parameters>` | Get a result from urban dictionary. Use `-number <number>` to get a different number result. | [Here](http://i.imgur.com/CHFE6eN.png)
 userinfo | `kumiko userinfo [user]` | Get information on yourself or another user. | [Here](http://i.imgur.com/VF86Kjl.png) and [here](http://i.imgur.com/78qbIdK.png)
 weather | `kumiko weather <city, country code>` | Get weather information on a city from OpenWeatherMap. Separate the city and country code with a comma (,) to get an exact city, but the country code is not mandatory. | [Here](http://i.imgur.com/6wKYAbf.png)
+wiki | `kumiko wiki [page] [category]` | Get the link for the wiki based on the page you specified. | [Here](http://i.imgur.com/lhFoKJm.png)
 
 # Mod
 Command | Usage | Description | Example
