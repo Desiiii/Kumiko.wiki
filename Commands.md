@@ -3,7 +3,7 @@ The following is a list of commands with their usage. Arguments surrounded in `[
 
 Command | Usage | Description | Example 
 --- | --- | --- | --- 
-cry | `kumiko cry [@user(s)]` | When you need to get your emotions out, cry. Powered by weeb.sh. | [Here](https://i.imgur.com/uAbyMCI.png) and [here](http://i.imgur.com/KHTP61E.png)
+cry | `kumiko cry [@user(s)]` | When you need to get your emotions out, cry. Powered by weeb.sh. | [Here](http://i.imgur.com/uAbyMCI.png) and [here](http://i.imgur.com/KHTP61E.png)
 pat | `kumiko pat <@user(s)>` | Pat a user. Powered by weeb.sh. | [Here](http://i.imgur.com/bPp4ShJ.png)
 
 # Currency
@@ -12,7 +12,7 @@ Command | Usage | Description | Example
 balance | `kumiko balance [user]` | Check yours or another user's balance. | [Here](http://i.imgur.com/pUF1Rne.png)
 bet | `kumiko bet <colour> <amount>` | Bet on a horse race by specifying the colour (red, green, or blue) | [Here](http://i.imgur.com/ZaNUcLF.png)
 daily | `kumiko daily` | Get your daily credits (150). Has a cooldown of 1 day. | [Here](http://i.imgur.com/UgcLAMt.png)
-description | `kumiko description <description>` | Set the description that will show on your profile. | [Here](https://i.imgur.com/PEfZXuI.png)
+description | `kumiko description <description>` | Set the description that will show on your profile. | [Here](http://i.imgur.com/PEfZXuI.png)
 divorce | `kumiko divorce` | Divorce your current partner. | [Here](http://i.imgur.com/vfjaBlW.png)
 gamble | `kumiko gamble <amount>` | Gamble a certain amount of money to try to win it all. Is a 33% chance to win. | [Here](http://i.imgur.com/jQIqAdz.png)
 loot | `kumiko loot` | Loot the currency channel for credits. | [Here](http://i.imgur.com/k9IbLC5.png)
