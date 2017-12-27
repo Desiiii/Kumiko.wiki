@@ -70,3 +70,6 @@ role | `kumiko role <user> <role>` | Add or remove a role to/from a user. | [Her
 softban | `kumiko softban <user> [reason]` | Ban and unban a user to clear messages. | No image available.
 unban | `kumiko unban <userid>` | Unban a user by their ID. | [Here](http://i.imgur.com/SZ6WZlu.png)
 unmute | `kumiko unmute <user>` | Remove the mute role from a user. | [Here](http://i.imgur.com/uL1xsLh.png)
+
+# Options
+For Kumiko's options, check the [Options Wiki](https://github.com/Desiiii/Kumiko/wiki/Options)
