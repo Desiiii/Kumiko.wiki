@@ -28,6 +28,7 @@ Command | Usage | Description | Example
 8ball | `kumiko 8ball <question>` | Ask the magic 8ball a question. | [Here](http://i.imgur.com/hAM3mga.png)
 bowling | `kumiko bowling` | Play a round of bowling. You can recieve credits if you win. | [Here](http://i.imgur.com/jzDrtE7.png)
 choose | `kumiko choose <options>` | Have Kumiko choose from a list of options. To make a multi word choice, surround it in quotes (") | [Here](http://i.imgur.com/gKDOo0W.png)
+length | `kumiko length <string> [--bypass]` | Get the length of a string. Note: If it has the word `dick` in it, it will bring a joke response. Append the message with --bypass and it will work as intended. | [Here](http://vgy.me/vf3T1V.png)
 trivia | `kumiko trivia [difficulty]` | Play a game of trivia. You will win $45 credits if you get the answer right. | [Here](http://i.imgur.com/1k2ijmx.png)
 
 # Image
@@ -73,3 +74,5 @@ unmute | `kumiko unmute <user>` | Remove the mute role from a user. | [Here](htt
 
 # Options
 For Kumiko's options, check the [Options Wiki](https://github.com/Desiiii/Kumiko/wiki/Options)
+
+These images were taken in my personal test guild, my personal community guild, and my bot guild.
