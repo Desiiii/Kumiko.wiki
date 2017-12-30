@@ -16,5 +16,6 @@ There are also some test commands to allow you to see if the options you set wil
 
 Test Command | Usage | Description
 --- | --- | ---
+check | `kumiko check` | Sends you a list of all of the set variables for this guild.
 logtest | `kumiko logtest` | Attempts to send a message to the log channel. If it fails, it will tell you.
 modlogtest | `kumiko modlogtest` | Attempts to send an embedded message to the mod log channel. If it fails, it will tell you.
